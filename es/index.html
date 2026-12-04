@@ -30,8 +30,8 @@
       <div class="hero-copy">
         <div class="status"><span></span> Abierto a oportunidades backend</div>
         <p class="eyebrow">Ingeniero Backend Senior</p>
-        <h1>Sistemas backend<br><span>hechos para durar.</span></h1>
-        <p class="lead">Soy Luis Eduardo Sequeda Loaiza, ingeniero backend con <strong>8 años de experiencia</strong> construyendo y manteniendo software en producción con Ruby on Rails, APIs, bases de datos e integraciones de sistemas.</p>
+        <h1>APIs confiables,<br><span>integraciones y sistemas backend.</span></h1>
+        <p class="lead">Soy Luis Eduardo Sequeda Loaiza, <strong>Ingeniero Backend Senior</strong> con 8 años de experiencia construyendo y manteniendo software en producción con Ruby on Rails, APIs, bases de datos, procesamiento asíncrono e integraciones de sistemas.</p>
         <div class="hero-stack">
           <span>Ruby on Rails</span><span>REST APIs</span><span>PostgreSQL</span><span>Integraciones de sistemas</span>
         </div>
@@ -73,9 +73,9 @@
       </div>
       <div class="expertise-grid">
         <article class="expertise-card"><span class="num">01</span><h3>Desarrollo de APIs</h3><p>Diseño y mantenimiento de REST APIs, validaciones, reglas de negocio y servicios backend.</p></article>
-        <article class="expertise-card"><span class="num">02</span><h3>System Integrations</h3><p>Conexión de servicios internos y externos gestionando fallos, sincronización y consistencia de datos.</p></article>
+        <article class="expertise-card"><span class="num">02</span><h3>Integraciones de sistemas</h3><p>Diseño de integraciones resilientes entre sistemas internos y externos, considerando sincronización, reintentos, idempotencia y consistencia de datos.</p></article>
         <article class="expertise-card"><span class="num">03</span><h3>Bases de datos y rendimiento</h3><p>Optimización de ActiveRecord, prevención de N+1, índices, paginación, operaciones bulk y grandes volúmenes de datos.</p></article>
-        <article class="expertise-card"><span class="num">04</span><h3>Procesamiento en background</h3><p>Flujos con Sidekiq y Redis, reintentos, seguimiento de jobs, idempotencia y procesamiento asíncrono.</p></article>
+        <article class="expertise-card"><span class="num">04</span><h3>Procesamiento en background</h3><p>Diseño de flujos asíncronos con Sidekiq y Redis, incluyendo reintentos, seguimiento de jobs, concurrencia e idempotencia.</p></article>
         <article class="expertise-card"><span class="num">05</span><h3>Calidad de código</h3><p>RSpec, Shoulda Matchers, code reviews e implementaciones mantenibles con responsabilidad técnica.</p></article>
         <article class="expertise-card"><span class="num">06</span><h3>Resolución de problemas complejos</h3><p>Investigación de problemas en APIs, bases de datos, integraciones y flujos de aplicación.</p></article>
       </div>
@@ -98,38 +98,82 @@
 
     <section class="section reveal" id="work">
       <div class="section-heading">
-        <div><p class="eyebrow">Case studies</p><h2>Trabajo profesional seleccionado.</h2></div>
+        <div><p class="eyebrow">Casos de estudio</p><h2>Trabajo profesional seleccionado.</h2></div>
         <span>El código fuente es propietario</span>
       </div>
-      <div class="case-grid">
+
+      <div class="case-grid case-grid-three">
         <article class="case-card">
           <div class="case-top"><span class="case-index">01</span><span class="case-company">Nowsta</span></div>
-          <h3>Gestión de personal para eventos</h3>
-          <p>Funcionalidades backend para asignación de personal, scheduling y operación de eventos.</p>
-          <ul><li>Integraciones con servicios externos</li><li>Funcionalidades de facturación</li><li>Funcionalidades de scheduling</li><li>Gestión de descansos del personal</li><li>Mantenimiento backend y resolución de problemas</li></ul>
+          <h3>Scheduling y operación de personal</h3>
+          <p class="case-label">Contexto</p>
+          <p>Plataforma para gestionar personal de eventos, incluyendo asignación, scheduling y flujos relacionados con pagos.</p>
+          <p class="case-label">Mi contribución</p>
+          <ul>
+            <li>Integraciones con servicios externos</li>
+            <li>Funcionalidades relacionadas con facturas</li>
+            <li>Scheduling y gestión de descansos</li>
+            <li>Mantenimiento backend y resolución de problemas</li>
+          </ul>
           <div class="stack-line">Ruby · Rails · PostgreSQL · REST APIs</div>
         </article>
+
         <article class="case-card">
           <div class="case-top"><span class="case-index">02</span><span class="case-company">Partner Engineering and Science</span></div>
           <h3>Gestión de proyectos y profesionales</h3>
-          <p>Servicios backend para proyectos en múltiples ubicaciones y flujos de asignación de profesionales.</p>
-          <ul><li>Módulos de gestión de proyectos</li><li>Flujos de asignación de profesionales</li><li>Gestión de facturas</li><li>APIs e integraciones externas</li><li>Análisis de requerimientos y revisiones de código</li></ul>
+          <p class="case-label">Contexto</p>
+          <p>Plataforma para gestionar proyectos en múltiples ubicaciones y coordinar profesionales según los servicios requeridos.</p>
+          <p class="case-label">Mi contribución</p>
+          <ul>
+            <li>Módulos de gestión de proyectos</li>
+            <li>Flujos de asignación de profesionales</li>
+            <li>Gestión de facturas</li>
+            <li>APIs e integraciones externas</li>
+            <li>Análisis de requerimientos y revisiones de código</li>
+          </ul>
           <div class="stack-line">Ruby 3.1 · Rails 7 / 8.0.1 · PostgreSQL · REST APIs</div>
         </article>
+
+        <article class="case-card featured-case">
+          <div class="case-top"><span class="case-index">03</span><span class="case-company">Caso de ingeniería</span></div>
+          <h3>Consistencia entre datos relacionales y OpenSearch</h3>
+          <p class="case-label">Problema</p>
+          <p>Algunas operaciones bulk actualizaban registros directamente y evitaban callbacks responsables de la indexación, generando inconsistencias entre la base de datos y OpenSearch.</p>
+          <p class="case-label">Trabajo de ingeniería</p>
+          <ul>
+            <li>Rastreo de modelos y rutas de escritura afectadas</li>
+            <li>Identificación de operaciones que evitaban callbacks de indexación</li>
+            <li>Soporte para reindexación en background de registros afectados</li>
+            <li>Consideración de idempotencia y concurrencia durante la recuperación</li>
+            <li>Uso del trabajo de auditoría/versionado para ayudar a identificar registros inconsistentes</li>
+          </ul>
+          <div class="stack-line">Rails · PostgreSQL · OpenSearch · Background Jobs · Consistencia de datos</div>
+        </article>
       </div>
-      <p class="note">Estos casos de estudio describen responsabilidades y áreas técnicas sin exponer código confidencial del cliente ni detalles internos de implementación.</p>
+
+      <p class="note">Estos casos describen responsabilidades, problemas técnicos y decisiones de ingeniería sin exponer código confidencial del cliente ni detalles internos de implementación.</p>
+    </section>
+
+    <section class="section reveal" id="highlights">
+      <div class="section-heading">
+        <div><p class="eyebrow">Engineering highlights</p><h2>Problemas de producción sobre los que sé razonar.</h2></div>
+      </div>
+      <div class="highlight-grid">
+        <article class="highlight-card"><span>Consistencia de datos</span><p>Investigación de problemas de sincronización entre datos relacionales, callbacks, background jobs e índices de búsqueda.</p></article>
+        <article class="highlight-card"><span>Rendimiento</span><p>Optimización de ActiveRecord, prevención de N+1, índices, paginación, caché y operaciones bulk para conjuntos de datos grandes.</p></article>
+        <article class="highlight-card"><span>Sistemas asíncronos</span><p>Trabajo con Sidekiq y Redis alrededor de reintentos, tracking de jobs, concurrencia e idempotencia.</p></article>
+      </div>
     </section>
 
     <section class="section reveal" id="projects">
       <div class="section-heading">
         <div><p class="eyebrow">GitHub</p><h2>Trabajo público seleccionado.</h2></div>
-        <span>Mejorados progresivamente</span>
+        <span>Tres repositorios que vale la pena seguir</span>
       </div>
       <div class="project-list">
-        <a class="project-row" href="https://github.com/marcs16/aps" target="_blank" rel="noreferrer"><div><strong>APS</strong><span>Rails · Auth · Authorization · Integrations · File processing · RSpec</span></div><b>↗</b></a>
-        <a class="project-row" href="https://github.com/marcs16/test_api" target="_blank" rel="noreferrer"><div><strong>Test API</strong><span>Rails API · Serializers · Pagination · RSpec · FactoryBot · Shoulda</span></div><b>↗</b></a>
-        <a class="project-row" href="https://github.com/marcs16/twitter_bookmarks" target="_blank" rel="noreferrer"><div><strong>Twitter Bookmarks</strong><span>OAuth · External APIs · Payments · PostgreSQL · Redis</span></div><b>↗</b></a>
-        <a class="project-row" href="https://github.com/marcs16/colpayment" target="_blank" rel="noreferrer"><div><strong>ColPayment</strong><span>Rails 7 · PostgreSQL · Redis</span></div><b>↗</b></a>
+        <a class="project-row" href="https://github.com/marcs16/aps" target="_blank" rel="noreferrer"><div><strong>APS</strong><span>Rails · Auth · Authorization · Integrations · File processing · RSpec</span><small>Demuestra una aplicación más amplia con múltiples preocupaciones de negocio e integraciones.</small></div><b>↗</b></a>
+        <a class="project-row" href="https://github.com/marcs16/test_api" target="_blank" rel="noreferrer"><div><strong>Test API</strong><span>Rails API · Serializers · Pagination · RSpec · FactoryBot · Shoulda</span><small>Demuestra estructura de APIs, pruebas automatizadas y desarrollo Rails enfocado en backend.</small></div><b>↗</b></a>
+        <a class="project-row" href="https://github.com/marcs16/twitter_bookmarks" target="_blank" rel="noreferrer"><div><strong>Twitter Bookmarks</strong><span>OAuth · External APIs · Payments · PostgreSQL · Redis</span><small>Demuestra trabajo con integraciones de servicios externos dentro de una aplicación Rails.</small></div><b>↗</b></a>
       </div>
     </section>
 
@@ -145,9 +189,11 @@
     </section>
 
     <section class="section reveal">
-      <div class="section-heading"><div><p class="eyebrow">Stack</p><h2>Herramientas con las que trabajo.</h2></div></div>
-      <div class="tech-cloud">
-        <span>Ruby</span><span>Ruby on Rails</span><span>PostgreSQL</span><span>MySQL</span><span>REST APIs</span><span>RSpec</span><span>Shoulda Matchers</span><span>Sidekiq</span><span>Redis</span><span>Git</span><span>AWS</span><span>OpenSearch</span>
+      <div class="section-heading"><div><p class="eyebrow">Tecnología</p><h2>Herramientas agrupadas por propósito.</h2></div></div>
+      <div class="stack-groups">
+        <article><span>Backend principal</span><strong>Ruby · Ruby on Rails · REST APIs · PostgreSQL · MySQL</strong></article>
+        <article><span>Asíncrono y datos</span><strong>Sidekiq · Redis · OpenSearch · Procesamiento en background</strong></article>
+        <article><span>Calidad y entrega</span><strong>RSpec · Shoulda Matchers · Git · GitHub · AWS básico</strong></article>
       </div>
     </section>
 
@@ -155,6 +201,11 @@
       <p class="eyebrow">Siguiente etapa</p>
       <h2>Ingeniería backend + IA.</h2>
       <p>Actualmente ampliando conocimientos en Python, FastAPI, AI Engineering y Forward Deployed Engineering, manteniendo como base los fundamentos backend y la responsabilidad sobre sistemas en producción.</p>
+    </section>
+
+    <section class="section reveal outside-code">
+      <p class="eyebrow">Fuera del código</p>
+      <p>Tenis de mesa · Música · Aprendizaje continuo</p>
     </section>
 
     <section class="section contact reveal" id="contact">
