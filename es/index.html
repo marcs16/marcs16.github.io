@@ -1,153 +1,173 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Luis Eduardo Sequeda Loaiza | Ingeniero Backend Senior</title>
-  <meta name="description" content="Ingeniero Backend Senior especializado en Ruby on Rails, APIs e integraciones de sistemas." />
-  <link rel="stylesheet" href="../styles.css" />
+  <meta name="description" content="Ingeniero Backend Senior con 8 años de experiencia en Ruby on Rails, APIs e integraciones de sistemas.">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../script.js"></script>
 </head>
 <body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
   <header class="nav">
-    <a class="brand" href="#top">Luis Eduardo</a>
+    <a class="brand" href="#top"><span class="ruby-dot"></span> Luis Eduardo</a>
     <nav>
+      <a href="#expertise">Especialidad</a>
       <a href="#experience">Experiencia</a>
       <a href="#work">Casos de estudio</a>
       <a href="#projects">Proyectos</a>
+      <a href="#certifications">Formación</a>
       <a href="#contact">Contacto</a>
       <a class="lang" href="../">EN</a>
     </nav>
   </header>
 
   <main id="top">
-    <section class="hero">
-      <p class="eyebrow">Ingeniero Backend Senior</p>
-      <h1>Luis Eduardo<br/>Sequeda Loaiza</h1>
-      <p class="lead">8 años construyendo software backend con Ruby on Rails, APIs e integraciones de sistemas.</p>
-      <div class="actions">
-        <a class="btn primary" href="#work">Ver mi trabajo</a>
-        <a class="btn" href="https://github.com/marcs16">GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/luis-eduardo-sequeda-loaiza">LinkedIn</a>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2>Acerca de mí</h2>
-      <p>Ingeniero Backend Senior con 8 años de experiencia profesional en desarrollo de software, especializado en Ruby on Rails, servicios backend, APIs e integraciones de sistemas. Experiencia convirtiendo requerimientos de negocio en software mantenible, revisando código y resolviendo problemas técnicos complejos.</p>
-      <p>Actualmente estoy ampliando mis conocimientos en AI Engineering, Python, FastAPI y Forward Deployed Engineering.</p>
-    </section>
-
-    <section class="section" id="experience">
-      <div class="section-heading">
-        <h2>Experiencia profesional</h2>
-        <span>Sistemas en producción</span>
-      </div>
-
-      <article class="experience">
-        <div class="meta">
-          <strong>BairesDev</strong>
-          <span>Abr 2022 — Oct 2026</span>
+    <section class="hero reveal">
+      <div class="hero-copy">
+        <div class="status"><span></span> Abierto a oportunidades backend</div>
+        <p class="eyebrow">Ingeniero Backend Senior</p>
+        <h1>Sistemas backend<br><span>hechos para durar.</span></h1>
+        <p class="lead">Soy Luis Eduardo Sequeda Loaiza, ingeniero backend con <strong>8 años de experiencia</strong> construyendo y manteniendo software en producción con Ruby on Rails, APIs, bases de datos e integraciones de sistemas.</p>
+        <div class="hero-stack">
+          <span>Ruby on Rails</span><span>REST APIs</span><span>PostgreSQL</span><span>Integraciones de sistemas</span>
         </div>
-        <div>
+        <div class="actions">
+          <a class="btn primary" href="#work">Ver mi trabajo</a>
+          <a class="btn" href="https://github.com/marcs16" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a class="btn" href="https://www.linkedin.com/in/luis-eduardo-sequeda-loaiza" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      <div class="portrait-wrap">
+        <div class="portrait-frame">
+          <img src="assets/profile.webp" alt="Retrato profesional de Luis Eduardo Sequeda Loaiza">
+        </div>
+        <div class="code-card">
+          <span class="code-label">backend.rb</span>
+          <code><i>class</i> Engineer<br>&nbsp;&nbsp;include Rails<br>&nbsp;&nbsp;focus :apis, :integrations<br>&nbsp;&nbsp;experience 8.years<br><i>end</i></code>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-heading">
+        <div><p class="eyebrow">Profile</p><h2>Primero, experiencia en producción.</h2></div>
+      </div>
+      <div class="about-grid">
+        <p class="big-copy">Me especializo en convertir requerimientos de negocio en soluciones backend mantenibles, revisar código, integrar sistemas y resolver problemas complejos entre aplicaciones, APIs y bases de datos.</p>
+        <div class="metrics">
+          <div><strong>8</strong><span>años de experiencia profesional</span></div>
+          <div><strong>4+</strong><span>años en BairesDev</span></div>
+          <div><strong>Rails</strong><span>especialización backend principal</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="expertise">
+      <div class="section-heading">
+        <div><p class="eyebrow">Qué hago</p><h2>Ingeniería backend de extremo a extremo.</h2></div>
+      </div>
+      <div class="expertise-grid">
+        <article class="expertise-card"><span class="num">01</span><h3>Desarrollo de APIs</h3><p>Diseño y mantenimiento de REST APIs, validaciones, reglas de negocio y servicios backend.</p></article>
+        <article class="expertise-card"><span class="num">02</span><h3>System Integrations</h3><p>Conexión de servicios internos y externos gestionando fallos, sincronización y consistencia de datos.</p></article>
+        <article class="expertise-card"><span class="num">03</span><h3>Bases de datos y rendimiento</h3><p>Optimización de ActiveRecord, prevención de N+1, índices, paginación, operaciones bulk y grandes volúmenes de datos.</p></article>
+        <article class="expertise-card"><span class="num">04</span><h3>Procesamiento en background</h3><p>Flujos con Sidekiq y Redis, reintentos, seguimiento de jobs, idempotencia y procesamiento asíncrono.</p></article>
+        <article class="expertise-card"><span class="num">05</span><h3>Calidad de código</h3><p>RSpec, Shoulda Matchers, code reviews e implementaciones mantenibles con responsabilidad técnica.</p></article>
+        <article class="expertise-card"><span class="num">06</span><h3>Resolución de problemas complejos</h3><p>Investigación de problemas en APIs, bases de datos, integraciones y flujos de aplicación.</p></article>
+      </div>
+    </section>
+
+    <section class="section reveal" id="experience">
+      <div class="section-heading">
+        <div><p class="eyebrow">Experiencia</p><h2>Sistemas reales. Restricciones reales.</h2></div>
+        <span>Software en producción</span>
+      </div>
+      <article class="timeline-item">
+        <div class="timeline-meta"><strong>BairesDev</strong><span>Apr 2022 — Oct 2026</span></div>
+        <div class="timeline-body">
           <h3>Ingeniero Backend Senior</h3>
-          <p>Desarrollo backend para aplicaciones en producción, incluyendo nuevas funcionalidades, integraciones, revisiones de código, análisis de requerimientos, pruebas y resolución de problemas complejos.</p>
+          <p>Desarrollo backend para aplicaciones en producción: nuevas funcionalidades, integraciones, revisiones de código, análisis de requerimientos, pruebas y resolución de problemas complejos.</p>
+          <div class="client-pills"><span>Nowsta</span><span>Partner Engineering and Science</span></div>
         </div>
       </article>
     </section>
 
-    <section class="section" id="work">
+    <section class="section reveal" id="work">
       <div class="section-heading">
-        <h2>Casos de estudio profesionales</h2>
-        <span>Trabajo propietario en producción</span>
+        <div><p class="eyebrow">Case studies</p><h2>Trabajo profesional seleccionado.</h2></div>
+        <span>El código fuente es propietario</span>
       </div>
-
-      <div class="grid">
-        <article class="card">
-          <p class="tag">Nowsta</p>
+      <div class="case-grid">
+        <article class="case-card">
+          <div class="case-top"><span class="case-index">01</span><span class="case-company">Nowsta</span></div>
           <h3>Gestión de personal para eventos</h3>
-          <p>Trabajé en funcionalidades backend para soportar la asignación de personal y la operación de eventos.</p>
-          <ul>
-            <li>Integraciones con servicios externos</li>
-            <li>Funcionalidades relacionadas con facturas</li>
-            <li>Funcionalidades de programación de turnos</li>
-            <li>Gestión de descansos del personal</li>
-            <li>Mantenimiento backend y resolución de problemas</li>
-          </ul>
-          <p class="stack">Ruby · Ruby on Rails · PostgreSQL · REST APIs</p>
+          <p>Funcionalidades backend para asignación de personal, scheduling y operación de eventos.</p>
+          <ul><li>Integraciones con servicios externos</li><li>Funcionalidades de facturación</li><li>Funcionalidades de scheduling</li><li>Gestión de descansos del personal</li><li>Mantenimiento backend y resolución de problemas</li></ul>
+          <div class="stack-line">Ruby · Rails · PostgreSQL · REST APIs</div>
         </article>
-
-        <article class="card">
-          <p class="tag">Partner Engineering and Science</p>
+        <article class="case-card">
+          <div class="case-top"><span class="case-index">02</span><span class="case-company">Partner Engineering and Science</span></div>
           <h3>Gestión de proyectos y profesionales</h3>
-          <p>Trabajé en servicios backend para operaciones de proyectos en múltiples ubicaciones.</p>
-          <ul>
-            <li>Módulos de gestión de proyectos</li>
-            <li>Flujos de asignación de profesionales</li>
-            <li>Gestión de facturas</li>
-            <li>APIs e integraciones externas</li>
-            <li>Análisis de requerimientos y revisiones de código</li>
-          </ul>
-          <p class="stack">Ruby 3.1 · Rails 7 / 8.0.1 · PostgreSQL · REST APIs</p>
+          <p>Servicios backend para proyectos en múltiples ubicaciones y flujos de asignación de profesionales.</p>
+          <ul><li>Módulos de gestión de proyectos</li><li>Flujos de asignación de profesionales</li><li>Gestión de facturas</li><li>APIs e integraciones externas</li><li>Análisis de requerimientos y revisiones de código</li></ul>
+          <div class="stack-line">Ruby 3.1 · Rails 7 / 8.0.1 · PostgreSQL · REST APIs</div>
         </article>
       </div>
-
-      <p class="note">El código fuente de estos proyectos es propietario y no puede compartirse públicamente. Estos casos de estudio describen mi trabajo sin exponer información confidencial.</p>
+      <p class="note">Estos casos de estudio describen responsabilidades y áreas técnicas sin exponer código confidencial del cliente ni detalles internos de implementación.</p>
     </section>
 
-    <section class="section" id="projects">
+    <section class="section reveal" id="projects">
       <div class="section-heading">
-        <h2>Trabajo público seleccionado</h2>
-        <span>Repositorios en proceso de mejora</span>
+        <div><p class="eyebrow">GitHub</p><h2>Trabajo público seleccionado.</h2></div>
+        <span>Mejorados progresivamente</span>
       </div>
-
-      <div class="projects">
-        <a class="project" href="https://github.com/marcs16/aps">
-          <strong>APS</strong>
-          <span>Aplicación Rails con autenticación, autorización, integraciones, procesamiento de archivos y pruebas.</span>
-        </a>
-        <a class="project" href="https://github.com/marcs16/test_api">
-          <strong>Test API</strong>
-          <span>API Rails con serializers, paginación, RSpec, FactoryBot y Shoulda Matchers.</span>
-        </a>
-        <a class="project" href="https://github.com/marcs16/twitter_bookmarks">
-          <strong>Twitter Bookmarks</strong>
-          <span>Proyecto Rails con OAuth, APIs externas, pagos y Redis.</span>
-        </a>
-        <a class="project" href="https://github.com/marcs16/colpayment">
-          <strong>ColPayment</strong>
-          <span>Aplicación Rails 7 con PostgreSQL y Redis.</span>
-        </a>
+      <div class="project-list">
+        <a class="project-row" href="https://github.com/marcs16/aps" target="_blank" rel="noreferrer"><div><strong>APS</strong><span>Rails · Auth · Authorization · Integrations · File processing · RSpec</span></div><b>↗</b></a>
+        <a class="project-row" href="https://github.com/marcs16/test_api" target="_blank" rel="noreferrer"><div><strong>Test API</strong><span>Rails API · Serializers · Pagination · RSpec · FactoryBot · Shoulda</span></div><b>↗</b></a>
+        <a class="project-row" href="https://github.com/marcs16/twitter_bookmarks" target="_blank" rel="noreferrer"><div><strong>Twitter Bookmarks</strong><span>OAuth · External APIs · Payments · PostgreSQL · Redis</span></div><b>↗</b></a>
+        <a class="project-row" href="https://github.com/marcs16/colpayment" target="_blank" rel="noreferrer"><div><strong>ColPayment</strong><span>Rails 7 · PostgreSQL · Redis</span></div><b>↗</b></a>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section reveal" id="certifications">
       <div class="section-heading">
-        <h2>Tecnologías principales</h2>
+        <div><p class="eyebrow">Formación</p><h2>Formación técnica adicional.</h2></div>
       </div>
-      <div class="chips">
-        <span>Ruby</span><span>Ruby on Rails</span><span>PostgreSQL</span><span>REST APIs</span>
-        <span>RSpec</span><span>Shoulda Matchers</span><span>Sidekiq</span><span>Redis</span>
-        <span>Git</span><span>AWS</span>
+      <div class="cert-grid">
+        <article class="cert-card"><span>2019</span><h3>NGD Linux Essentials</h3><p>Universidad Católica de Oriente</p></article>
+        <article class="cert-card"><span>2019</span><h3>CCNA R&S: Introduction to Networks</h3><p>Universidad Católica de Oriente</p></article>
+        <article class="cert-card"><span>2018</span><h3>Introduction to IoT</h3><p>Universidad Católica de Oriente</p></article>
       </div>
     </section>
 
-    <section class="section learning">
-      <p class="eyebrow">Actualmente aprendiendo</p>
-      <h2>Backend + AI Engineering</h2>
-      <p>Python · FastAPI · AI Engineering · Forward Deployed Engineering</p>
+    <section class="section reveal">
+      <div class="section-heading"><div><p class="eyebrow">Stack</p><h2>Herramientas con las que trabajo.</h2></div></div>
+      <div class="tech-cloud">
+        <span>Ruby</span><span>Ruby on Rails</span><span>PostgreSQL</span><span>MySQL</span><span>REST APIs</span><span>RSpec</span><span>Shoulda Matchers</span><span>Sidekiq</span><span>Redis</span><span>Git</span><span>AWS</span><span>OpenSearch</span>
+      </div>
     </section>
 
-    <section class="section contact" id="contact">
-      <h2>Contacto</h2>
-      <p>Abierto a oportunidades como Ingeniero Backend Senior y roles donde la ingeniería backend se conecte con inteligencia artificial.</p>
+    <section class="section learning reveal">
+      <p class="eyebrow">Siguiente etapa</p>
+      <h2>Ingeniería backend + IA.</h2>
+      <p>Actualmente ampliando conocimientos en Python, FastAPI, AI Engineering y Forward Deployed Engineering, manteniendo como base los fundamentos backend y la responsabilidad sobre sistemas en producción.</p>
+    </section>
+
+    <section class="section contact reveal" id="contact">
+      <p class="eyebrow">Conectemos</p>
+      <h2>Construyendo sistemas backend confiables — y avanzando hacia lo que sigue.</h2>
       <div class="actions">
-        <a class="btn primary" href="mailto:luis.edo1234@gmail.com">Email</a>
-        <a class="btn" href="https://www.linkedin.com/in/luis-eduardo-sequeda-loaiza">LinkedIn</a>
-        <a class="btn" href="https://github.com/marcs16">GitHub</a>
+        <a class="btn primary" href="mailto:luis.edo1234@gmail.com">Escríbeme</a>
+        <a class="btn" href="https://www.linkedin.com/in/luis-eduardo-sequeda-loaiza" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a class="btn" href="https://github.com/marcs16" target="_blank" rel="noreferrer">GitHub ↗</a>
       </div>
     </section>
   </main>
 
-  <footer>© 2026 Luis Eduardo Sequeda Loaiza</footer>
+  <footer><span>© 2026 Luis Eduardo Sequeda Loaiza</span><span>Ingeniero Backend Senior · Colombia</span></footer>
 </body>
 </html>
