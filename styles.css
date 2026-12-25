@@ -29,3 +29,5 @@
 .outside-grid p{margin:0;color:var(--muted);font-size:14px}
 @media(max-width:900px){.earlier-experience{grid-template-columns:1fr 1fr}.outside-grid{grid-template-columns:1fr}}
 @media(max-width:600px){.earlier-experience{grid-template-columns:1fr}}
+
+.project-demo{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 4px 18px;color:var(--muted);font-size:13px}.project-demo a{color:var(--ruby2);font-weight:700;white-space:nowrap}.project-demo a:hover{text-decoration:underline}@media(max-width:600px){.project-demo{align-items:flex-start;flex-direction:column;gap:6px}}
