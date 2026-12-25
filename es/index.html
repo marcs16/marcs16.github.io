@@ -158,9 +158,50 @@
       </div>
       <div class="project-list">
         <a class="project-row" href="https://github.com/marcs16/link_box" target="_blank" rel="noreferrer"><div><strong>Link Box</strong><span>Rails 8 · REST API · PostgreSQL · Active Job · GraphQL · RSpec</span><small>API de gestión de recursos digitales con operaciones masivas idempotentes, exportaciones asíncronas, búsqueda e integración GraphQL.</small></div><b>↗</b></a>
+        <details class="project-demo">
+          <summary>Ejemplo: crear y buscar un bookmark</summary>
+          <p>Petición y fragmento de respuesta de ejemplo. Los ID y fechas varían.</p>
+          <pre><code>POST /api/v1/bookmarks
+{"bookmark":{"title":"Rails Guides","url":"https://guides.rubyonrails.org"}}
+
+201 Created
+{"data":{"title":"Rails Guides","url":"https://guides.rubyonrails.org"}}</code></pre>
+          <p>El recorrido local incluye peticiones curl ejecutables.</p>
+          <a href="https://github.com/marcs16/link_box#try-the-api" target="_blank" rel="noreferrer">Abrir recorrido de Link Box ↗</a>
+        </details>
         <a class="project-row" href="https://github.com/marcs16/twitter_bookmarks" target="_blank" rel="noreferrer"><div><strong>Twitter Bookmarks</strong><span>Rails 7 · OAuth · Twitter API v2 · Stripe · PostgreSQL · RSpec</span><small>Integración con Twitter/X, renovación de tokens OAuth, filtrado de bookmarks y control de acceso por suscripción.</small></div><b>↗</b></a>
+        <details class="project-demo">
+          <summary>Ejemplo: filtrar publicaciones guardadas</summary>
+          <p>Datos ilustrativos; las anotaciones reales dependen de Twitter/X.</p>
+          <pre><code>Anotación: dominio 10 · entidad 20 · Ruby
+Clave de carpeta: 10-20
+Filtro: ?folder=10-20</code></pre>
+          <p>El flujo completo requiere credenciales, acceso a la API y suscripción.</p>
+          <a href="https://github.com/marcs16/twitter_bookmarks#demo-walkthrough" target="_blank" rel="noreferrer">Abrir recorrido de Twitter Bookmarks ↗</a>
+        </details>
         <a class="project-row" href="https://github.com/marcs16/aps" target="_blank" rel="noreferrer"><div><strong>APS</strong><span>Rails · Auth · Authorization · Integrations · File processing · RSpec</span><small>Demuestra una aplicación más amplia con múltiples preocupaciones de negocio e integraciones.</small></div><b>↗</b></a>
+        <details class="project-demo">
+          <summary>Ejemplo: explorar registros administrativos</summary>
+          <p>Registros de ejemplo incluidos en el seed local.</p>
+          <pre><code>Evento: Monthly Operations Review
+Dispositivo: Administration Laptop (LAP-001)
+Contrato: APS-001</code></pre>
+          <p>Ejecuta la aplicación en local e inicia sesión con la cuenta de prueba.</p>
+          <a href="https://github.com/marcs16/aps#demo-walkthrough" target="_blank" rel="noreferrer">Abrir recorrido de APS ↗</a>
+        </details>
         <a class="project-row" href="https://github.com/marcs16/test_api" target="_blank" rel="noreferrer"><div><strong>Test API</strong><span>Rails API · Serializers · Pagination · RSpec · FactoryBot · Shoulda</span><small>Demuestra estructura de APIs, pruebas automatizadas y desarrollo Rails enfocado en backend.</small></div><b>↗</b></a>
+        <details class="project-demo">
+          <summary>Ejemplo: explorar la API de libros</summary>
+          <p>El seed local incluye libros y autores.</p>
+          <pre><code>GET /api/v1/books
+
+Títulos de ejemplo:
+• Domain-Driven Rails
+• Practical API Design
+• Refactoring Patterns</code></pre>
+          <p>Ejecuta el proyecto en local y usa Swagger interactivo en /api-docs.</p>
+          <a href="https://github.com/marcs16/test_api#try-the-api" target="_blank" rel="noreferrer">Abrir recorrido de Test API ↗</a>
+        </details>
       </div>
     </section>
 
